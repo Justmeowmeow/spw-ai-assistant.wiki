@@ -1,19 +1,12 @@
-# Aura 使用手册（v1.3.0）
+# Aura 用户手册
 
-欢迎使用 **Aura**——适用于 **Salt Player for Windows（SPW）** 的 AI 音乐助手插件。  
-通过 Aura，你可以用自然语言询问自己的本地曲库、查看当前播放队列与听歌记录、分析听歌品味，并让 AI 从曲库中挑选歌曲生成歌单，一键播放、追加队列或存为 Salt Player 原生歌单。
+正文与插件内置用户手册一致，按以下主题阅读。
 
-> **说明**：使用前需要先配置至少一个 AI 模型接口（支持各家 API Key、Claude、ChatGPT Plus/Pro 订阅账号直连或本地 Ollama）。
+- **[开始使用](https://github.com/Justmeowmeow/spw-ai-assistant/wiki/%E5%AE%89%E8%A3%85%E4%B8%8E%E6%9D%83%E9%99%90%E8%AE%BE%E7%BD%AE#%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8)**：完成首次连接，了解怎样描述任务。
+- **[AI 能做什么](https://github.com/Justmeowmeow/spw-ai-assistant/wiki/%E5%AF%B9%E8%AF%9D%E3%80%81%E9%80%89%E6%AD%8C%E4%B8%8E%E6%92%AD%E6%94%BE%E5%8A%9F%E8%83%BD#ai-%E8%83%BD%E5%81%9A%E4%BB%80%E4%B9%88)**：找歌、播放与队列、歌单、曲库整理、文件标签、封面和定时任务。
+- **[聊天与操作确认](https://github.com/Justmeowmeow/spw-ai-assistant/wiki/%E5%AF%B9%E8%AF%9D%E3%80%81%E9%80%89%E6%AD%8C%E4%B8%8E%E6%92%AD%E6%94%BE%E5%8A%9F%E8%83%BD#%E8%81%8A%E5%A4%A9%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%A1%AE%E8%AE%A4)**：输入与历史、执行结果，以及需要确认的操作。
+- **[模型接入](https://github.com/Justmeowmeow/spw-ai-assistant/wiki/%E6%A8%A1%E5%9E%8B%E4%B8%8E%E8%B4%A6%E5%8F%B7%E9%85%8D%E7%BD%AE#%E6%A8%A1%E5%9E%8B%E6%8E%A5%E5%85%A5)**：API Key、服务商预设、自定义接口、本地 Ollama 与 ChatGPT 登录。
+- **[外部智能体](https://github.com/Justmeowmeow/spw-ai-assistant/wiki/%E5%A4%96%E9%83%A8%E6%99%BA%E8%83%BD%E4%BD%93#%E5%A4%96%E9%83%A8%E6%99%BA%E8%83%BD%E4%BD%93)**：连接 Codex、Claude Code、Cursor 等，使用 CLI / MCP 查询或操作播放器。
+- **[常见问题与数据](https://github.com/Justmeowmeow/spw-ai-assistant/wiki/%E6%8F%92%E4%BB%B6%E8%AE%BE%E7%BD%AE%E4%B8%8E%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98#%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E4%B8%8E%E6%95%B0%E6%8D%AE)**：排查工具调用、曲库、宿主兼容与连接问题，了解数据保存和发送范围。
 
-## 目录导航
-
-1. **[[安装与权限设置]]**：如何下载安装 `.spmod` 插件包、授予所需权限以及找到 Aura 入口。
-2. **[[模型与账号配置]]**：如何配置多套模型预设、使用 ChatGPT 订阅（OAuth）免 Key 登录、连接 Claude / 本地 Ollama 或自定义接口，以及设置思考强度。
-3. **[[对话、选歌与播放功能]]**：如何使用 `/` 快捷指令、提示词排队、多会话管理、折叠思考过程，以及推荐歌单卡片的播放、追加队列、插播下一首与存为原生歌单操作。
-4. **[[插件设置与常见问题]]**：插件设置页各项开关含义、数据保存位置以及常见报错排查。
-
-## 三步快速开始
-
-1. 在 SPW「**设置 → 模组管理**」导入并启用 `plugin-com.spw.ai.assistant-<版本>.spmod`，勾选 **允许读取曲库** 与 **允许修改应用行为与界面** 权限。
-2. 点击左侧栏新增的 **Aura** 入口，点击左下角当前模型按钮（或右上角齿轮图标）打开「**模型与预设管理**」。
-3. 选择你常用的服务商填写 API Key（或使用 **ChatGPT 订阅（OAuth）** 登录 / 连接本地 **Ollama**），选择模型并点击 **保存并启用**，即可开始对话选歌。
+[下载插件与查看更新日志](https://github.com/Justmeowmeow/spw-ai-assistant/releases) · [返回项目](https://github.com/Justmeowmeow/spw-ai-assistant)
